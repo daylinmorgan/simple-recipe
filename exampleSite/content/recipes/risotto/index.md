@@ -4,11 +4,11 @@ date: 2021-03-26T19:02:41-05:00
 draft: false
 title: "Risotto" # The title of your awesome recipe
 image: risotto.webp # Name of image in recipe bundle
-category: # type of meal --- must be a list!
+category: # type of meal, list or value
   - Dinner
-cuisine: # region for recipe --- must be a list!
+cuisine: # region for recipe, list or value
   - Italian
-tags: # general info to connect to other recipes --- must be a list! 
+tags: # general info to connect to other recipes, list or value
   - rice
   - untested 
 yield: # number of servings

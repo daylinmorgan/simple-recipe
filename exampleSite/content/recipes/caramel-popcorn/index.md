@@ -4,12 +4,10 @@ date: 2021-03-25T19:31:55-05:00
 draft: false
 title: "Caramel Popcorn" # The title of your awesome recipe
 image: /images/xkcd720.png # Name of image in recipe bundle
-category: # type of food --- must be a list!
-  - snack
-cuisine: # region for recipe --- must be a list!
+category: snack # type of food, list or value
+cuisine: # region for recipe, list or value
 # - French, Mediterranean, American, etc
-tags: # general info to connect to other recipes --- must be a list!
-  - sweet
+tags: sweet # general info to connect to other recipes, list or value
 
 ingredients:
   - 1 cup brown sugar

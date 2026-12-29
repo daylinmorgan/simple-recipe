@@ -8,7 +8,7 @@ category: # type of meal, list or value
 # - Breakfast, Lunch, Dinner, Appetizer, Snack, Dessert
 cuisine: # region for recipe, list or value
 # - French, Mediterranean, American, etc 
-tags: # general info to connect to other recipes, list
+tags: # general info to connect to other recipes, list or value
 # - savory, sweet, vegan, etc.
 info:
   yield: # number of servings

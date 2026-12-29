@@ -32,13 +32,13 @@
    {{- end }}
   ]
   {{- with .Params.tags -}},
-  "keywords": "{{ delimit . ", "}}"
+  "keywords": "{{ delimit (partial "taxonomy-values.html" .) ", " }}"
   {{- end -}}
   {{- with .Params.category -}},
-  "recipeCategory": "{{ delimit . ", "}}"
+  "recipeCategory": "{{ delimit (partial "taxonomy-values.html" .) ", " }}"
   {{- end -}}
   {{- with .Params.cuisine -}},
-  "recipeCuisine": "{{ delimit . ", "}}"
+  "recipeCuisine": "{{ delimit (partial "taxonomy-values.html" .) ", " }}"
   {{- end }}
 }
 </script>

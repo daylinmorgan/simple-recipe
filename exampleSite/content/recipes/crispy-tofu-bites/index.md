@@ -4,11 +4,11 @@ date: 2021-03-26T11:01:29-05:00
 draft: false
 title: "Crispy Tofu Bites" # The title of your awesome recipe
 image: crispy-tofu-bites-002-1536x1025.jpg # Name of image in recipe bundle
-category: # type of meal --- must be a list!
+category: # type of meal, list or value
   - Dinner
-cuisine: # region for recipe --- must be a list!
+cuisine: # region for recipe, list or value
   - Japanese
-tags: # general info to connect to other recipes --- must be a list!
+tags: # general info to connect to other recipes, list or value
   - untested
   - vegan
   - vegetarian

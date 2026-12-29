@@ -4,11 +4,11 @@ date: 2021-03-27T10:16:10-05:00
 draft: false
 title: "Green Beans and Turkey" # The title of your awesome recipe
 image: green-beans-turkey.jpg # Name of image in recipe bundle
-category: # type of meal --- must be a list!
+category: # type of meal, list or value
   - Dinner
-cuisine: # region for recipe --- must be a list!
+cuisine: # region for recipe, list or value
   - Chinese
-tags: # general info to connect to other recipes --- must be a list! 
+tags: # general info to connect to other recipes, list or value
 # - savory, sweet, vegan, etc.
 yield: # number of servings
 prepTime: 
